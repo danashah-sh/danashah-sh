@@ -1,11 +1,11 @@
 # 👋 Hei, jeg heter Dana Shahein
 
-Jeg går VG2 IT og liker å jobbe med teknologi og utvikling 💻  
+Jeg går VG2 IT og liker å jobbe med teknologi og utvikling 
 Min største interesse er UX design og jeg synes det er sykt spennende å lage løsninger som faktisk er enkle, smarte og gode å bruke.
 
 ---
 
-## 🎨 Min største interesse: UX Design
+##  Min største interesse: UX Design
 
 Jeg liker å:
 
@@ -17,7 +17,7 @@ Jeg liker å:
 
 ---
 
-## 💻 Jeg liker å jobber med:
+##  Jeg liker å jobber med:
 
 - HTML & CSS  
 - JavaScript    
@@ -26,6 +26,6 @@ Jeg liker å:
 
 ---
 
-## 🎯 Målet mitt
+##  Målet mitt
 
 Jeg vil bli skikkelig god på UX og frontend, og jobbe med å lage digitale løsninger som folk faktisk liker å bruke.

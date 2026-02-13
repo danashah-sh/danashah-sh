@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hei, jeg heter Dana Shahein
 
-<!--
-**danashah-sh/danashah-sh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Jeg går VG2 IT og liker å jobbe med teknologi og utvikling 💻  
+Min største interesse er UX design og jeg synes det er sykt spennende å lage løsninger som faktisk er enkle, smarte og gode å bruke.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎨 Min største interesse: UX Design
+
+Jeg liker å:
+
+- Lage brukervennlige løsninger
+- Tenke på hvordan folk faktisk bruker en nettside eller app
+- Forbedre design 
+- Kombinere kreativitet og teknologi
+
+
+---
+
+## 💻 Jeg liker å jobber med:
+
+- HTML & CSS  
+- JavaScript    
+- Figma  
+- GitHub  
+
+---
+
+## 🎯 Målet mitt
+
+Jeg vil bli skikkelig god på UX og frontend, og jobbe med å lage digitale løsninger som folk faktisk liker å bruke.
